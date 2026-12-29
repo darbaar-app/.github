@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.svg" alt="SAMRAJAYA — Building quietly" width="100%"/>
+<img src="./banner.svg" alt="DARBAAR — Building quietly" width="100%"/>
 
 <br/>
 
@@ -12,6 +12,6 @@
 
 <sub>All repositories are currently private. Updates will be shared when ready.</sub>
 
-<sub>© 2026 Samrajaya</sub>
+<sub>© 2026 Darbaar</sub>
 
 </div>
